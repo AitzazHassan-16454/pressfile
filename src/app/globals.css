@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #f8f7f4;
+  --bg-surface: #ffffff;
+  --bg-well: #f1efea;
+  --border-hairline: #e4e0d8;
+  --border-strong: #c9c3b8;
+  --ink-primary: #141413;
+  --ink-secondary: #57554e;
+  --ink-muted: #7a776f;
+  --accent-primary: #c8432b;
+  --accent-primary-hover: #a93520;
+  --accent-primary-soft: #fdf1ee;
+  --accent-forest: #1e5e4b;
+  --accent-forest-soft: #eef7f4;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-paper);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg-paper);
+    color: var(--ink-primary);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  code,
+  kbd,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars and crisp focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

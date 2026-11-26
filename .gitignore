@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.next-dev/
+.next-build/
+out/
+.env*.local
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+config.bat
